@@ -7,3 +7,4 @@
 - Wireless Security : WPA3-SAE(strong security)
 - Mot de passe WIFI : Admlocal1
 
+Réalisé par Undarmaa
