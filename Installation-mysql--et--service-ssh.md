@@ -15,6 +15,10 @@
 ### 1 : Utiliser FileZilla
 1. Ouvrez FileZilla.
 2. Connectez-vous en SFTP .
+
+![image](https://github.com/user-attachments/assets/d6c03166-966f-45d0-9011-6b99d6674906)
+
+
 3. Naviguez jusqu’au fichier téléchargé sur votre machine locale.
 4. Transférez le fichier vers le serveur en le glissant-déposant dans un dossier de destination sur le serveur.
 
