@@ -14,7 +14,7 @@
 
 ### 1 : Utiliser FileZilla
 1. Ouvrez FileZilla.
-2. Connectez-vous en SFTP (voir les paramètres dans les étapes précédentes).
+2. Connectez-vous en SFTP .
 3. Naviguez jusqu’au fichier téléchargé sur votre machine locale.
 4. Transférez le fichier vers le serveur en le glissant-déposant dans un dossier de destination sur le serveur.
 
