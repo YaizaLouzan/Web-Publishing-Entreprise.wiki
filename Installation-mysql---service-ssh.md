@@ -57,5 +57,4 @@
 
 ---
 
-## **Étape 5 : Vérifier l'accès SSH et MySQL**
 
