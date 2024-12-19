@@ -1,5 +1,4 @@
-Welcome to the Web-Publishing-Entreprise wiki!
-
+Bienvenue dans la documentation officielle de Web Publishing Entreprise, votre référence complète pour découvrir nos services, comprendre nos solutions, et maximiser votre expérience de publication en ligne.
 
 # Table des matières
 
