@@ -4,5 +4,5 @@ Bienvenue dans la documentation officielle de Web Publishing Entreprise, votre r
 
 * [Installation MySQL et service SSH](https://github.com/YaizaLouzan/Web-Publishing-Entreprise/wiki/Installation-mysql--et--service-ssh)
 * [Routeur](https://github.com/YaizaLouzan/Web-Publishing-Entreprise/wiki/Routeur)
-* [Installation des applications](https://github.com/YaizaLouzan/Web-Publishing-Entreprise/wiki/Installation)
+* [Installation des applications](https://github.com/YaizaLouzan/Web-Publishing-Entreprise/wiki/Installation-des-applications)
 * [Installation de Debian 7](https://github.com/YaizaLouzan/Web-Publishing-Entreprise/wiki/Installation)
