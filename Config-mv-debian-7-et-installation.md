@@ -37,7 +37,7 @@ Après l'installation, nous allons modifier la configuration réseau pour attrib
 ### 4.1. Serveur Web
 1. Pendant l'installation, le **serveur Apache** a été installé automatiquement.
 2. Pour vérifier l'installation :
-   - Lancer le navigateur et accéder à l'adresse IP : `http://192.168.1.100`.
+   - Lancer le navigateur et accéder à l'adresse IP : `127.0.0.1`.
    - La page par défaut "It works!" doit s'afficher.
 
 3. Redémarrer Apache si nécessaire :
