@@ -14,4 +14,8 @@ Dans l'invite de commande, écrire :
 
 `aptitude install suphp-common libapache2-mod-php5-cli`
 
+OU
+
+`apt-get install php5=5.3.18`
+
 # WordPress
