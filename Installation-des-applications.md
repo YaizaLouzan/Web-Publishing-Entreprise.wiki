@@ -8,7 +8,7 @@ Version : 2.0.50
 Version : 5.5.27
 
 # PHP
-Version : 5.3.3
+Version : 5.3.18
 
 Dans l'invite de commande, écrire :
 
