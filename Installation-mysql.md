@@ -66,21 +66,21 @@ Cela indique que la connexion a été réussie et que vous êtes désormais dans
 
 1. **Création d'une base de données** :
     ```sql
-    CREATE DATABASE testdb;
+    CREATE DATABASE wordpress_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
     ```
-   Cette commande crée une nouvelle base de données nommée `testdb`.
+   Cette commande crée une nouvelle base de données nommée `wordpress_db`.
 
 2. **Création d'un utilisateur** :
     ```sql
-    CREATE USER 'testuser'@'localhost' IDENTIFIED BY 'Admlocal1';
+    CREATE USER 'user_wp'@'localhost' IDENTIFIED BY 'Admlocal1';
     ```
    Cette commande crée un utilisateur `testuser` avec le mot de passe `Admlocal1`.
 
 3. **Attribution des privilèges à l'utilisateur** :
     ```sql
-    GRANT ALL ON testdb.* TO 'testuser' IDENTIFIED BY 'Admlocal1';
+    GRANT ALL PRIVILEGES ON wordpress_db.* TO 'user_wp' IDENTIFIED BY 'Admlocal1';
     ```
-   Cette commande accorde tous les privilèges sur la base de données `testdb` à l'utilisateur `testuser`.
+   Cette commande accorde tous les privilèges sur la base de données `wordpress_db` à l'utilisateur `user_wp`.
 
 ### Résultat
 
@@ -88,11 +88,11 @@ Les commandes ont été exécutées avec succès, et la base de données ainsi q
 
 ---
 
-## 6. Connexion avec l'utilisateur `testuser`
+## 6. Connexion avec l'utilisateur `user_wp`
 
 ### Commande exécutée
 ```bash
-mysql -u testuser -p
+mysql -u user_wp -p
 ```
 
 ---
