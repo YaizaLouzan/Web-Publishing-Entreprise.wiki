@@ -83,16 +83,18 @@ C'est car le fichier "index.php" n'est pas présent et/ou qu'il est conflit avec
 On aura peut-être pas les permissions directes sur le gestionnaire de fichiers, donc on passe par le cmd:
 
 1.1. `cd ..` jusqu'à être dans le dossier racine 
+
 1.2. `cd /var/www` pour aller dans le bon dossier où on devra travailler
+
 1.3. `rm index.html` pour supprimer le fichier
 
-2. Créé (si pas fait automatiquement) le fichier index.php
+2. Créér (si pas fait automatiquement) le fichier index.php
 
 Toujours par ligne de commande:
 
 `nano index.php`
 
-On devra écrire le code suivant dedans:
+On devra écrire le code suivant dedans :
 
 <?php
 
