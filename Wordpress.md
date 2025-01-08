@@ -66,7 +66,7 @@ Si l'installation ne fonctionne pas :
 2. Connectez-vous avec l'identifiant et le mot de passe créés lors de l'installation.
 3. Si un mot de passe a été généré automatiquement, connectez-vous et rendez-vous dans **Profil** pour le modifier.
 
----
+_Fait par Timéo Chevalier_
 
 # Erreur "the requested URL /index.php was not found"
 
@@ -74,13 +74,42 @@ Si quand vous avez publié une page et vous voulez y accéder vous avez cette er
 
 ![Capture d'écran 2025-01-08 084637](https://github.com/user-attachments/assets/388fc6dd-3058-42dc-b1e3-8120378f632d)
 
-C'est car le fichier "index.php" est dans le mauvais dossier. Vous pouvez utiliser un serveur via SSH comme FileZilla pour le trouver plus facilement. Généralement, le fichier est dans /var/www/html . Donc s'il n'y est pas, il est sûrement dans les dossiers près de celui-là.
+C'est car le fichier "index.php" n'est pas présent et/ou qu'il est conflit avec le fichier "index.html" créé par Apache2. 
 
-Par exemple, dans notre cas, on a trouvé le fichier index.php dans le dossier /var/www/wp-content . Ceci ne fonctionnera pas car il se trouve dans un dossier de WordPress alors qu'il devait être dans le répertoire racine de l'installation de WordPress.
+## Étapes
 
-On a donc éxécuté la commande suivante, qui déplacera le fichier index.php depuis /var/www/wp-content à /var/www/ qui est donc le répertoire racine.
+1. Supprimer le fichier "index.html"
 
-`sudo mv /var/www/wp-content/index.php /var/www/`
+On aura peut-être pas les permissions directes sur le gestionnaire de fichiers, donc on passe par le cmd:
+
+1.1. `cd ..` jusqu'à être dans le dossier racine 
+1.2. `cd /var/www` pour aller dans le bon dossier où on devra travailler
+1.3. `rm index.html` pour supprimer le fichier
+
+2. Créé (si pas fait automatiquement) le fichier index.php
+
+Toujours par ligne de commande:
+
+`nano index.php`
+
+On devra écrire le code suivant dedans:
+
+<?php
+
+/**
+* @package WordPress
+*/
+
+/**
+* @var bool
+*/
+
+_define('WP_USE_THEMES', true);_
+
+
+_require( dirname( __FILE__ ) . '/wp-blog-header.php' );_
+
+Pour quitter: ctrl+x et enregistrer avec o/y
 
 
 _Fait par Yaiza Louzan_
