@@ -68,7 +68,23 @@ Si l'installation ne fonctionne pas :
 
 ---
 
----
+# Erreur "the requested URL /index.php was not found"
+
+Si quand vous avez publié une page et vous voulez y accéder vous avez cette erreur:
+
+![Capture d'écran 2025-01-08 084637](https://github.com/user-attachments/assets/388fc6dd-3058-42dc-b1e3-8120378f632d)
+
+C'est car le fichier "index.php" est dans le mauvais dossier. Vous pouvez utiliser un serveur via SSH comme FileZilla pour le trouver plus facilement. Généralement, le fichier est dans /var/www/html . Donc s'il n'y est pas, il est sûrement dans les dossiers près de celui-là.
+
+Par exemple, dans notre cas, on a trouvé le fichier index.php dans le dossier /var/www/wp-content . Ceci ne fonctionnera pas car il se trouve dans un dossier de WordPress alors qu'il devait être dans le répertoire racine de l'installation de WordPress.
+
+On a donc éxécuté la commande suivante, qui déplacera le fichier index.php depuis /var/www/wp-content à /var/www/ qui est donc le répertoire racine.
+
+`sudo mv /var/www/wp-content/index.php /var/www/`
+
+
+_Fait par Yaiza Louzan_
+
 
 
 
