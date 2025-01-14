@@ -2,22 +2,23 @@
 Cette documentation fournit des instructions pour assurer la maintenance des services et systèmes configurés sous Debian 7, y compris Apache, MySQL, et WordPress. Elle est destinée aux administrateurs systèmes et techniciens responsables de maintenir ces services en bon état de fonctionnement.
 # Présentation du Système
 ## Hyperviseur Proxmox
-- Version de Proxmox : 8.2.2
-- Ressources:
+* Version de Proxmox : 8.2.2
+* Ressources:
    - CPU: 4
    - RAM: 31.20 GiB
    - Disque : 93.93 GiB
 ## Machine Virtuelle Debian 7 
-- Nom de la VM: SRV-Deb7-1
-- Ressources attribuées:
-- CPU: 2
-- RAM : 4GiB
+* Nom de la VM: SRV-Deb7-1
+* Ressources attribuées:
+   - CPU: 2
+   - RAM : 4GiB
 ### Services Installés
 - Serveur Web: Apache 2.0.50
 - Base de Données : MySQL 5.5.27
 - PHP: Version 5.3.18
 - Application: WordPress
 # Tâches régulières de maintenace
+## 
 1. CPU, RAM et disque
 - Sur Proxmox vérifier les performances de la VM via l'interface graphique
 - Identifier toute surcharge ou utilisation excessive des ressources
@@ -52,7 +53,10 @@ Cette documentation fournit des instructions pour assurer la maintenance des ser
 - Reconfigurer les applications 
 > cp /backup/apache2.conf /etc/apache2/ pg_restore -U mysql -d new_database /backup/mysql.sql
 ## Test et Validation
-
+* Testez tous les services pour vous assurer qu’ils fonctionnent correctement :
+* Apache : Accédez à votre site web via un navigateur.
+* MySQL : Connectez-vous à la base de données.
+* WordPress : Connectez-vous à l’interface d’administration
 
 
 
