@@ -11,4 +11,8 @@
 # SRV-DEB7-2 (test)
 - 192.168.152.10
 # Wordpress
-- 192.168.152.10
+- 192.168.152.15 | Web publishing entreprise
+- 192.168.152.1x | Assets management Inc.
+- 192.168.152.1x | ProNet technologie 
+
+Réalisé par Undarmaa
