@@ -96,3 +96,4 @@ mysql -u user_wp -p
 ```
 
 ---
+Réalisé par Undarmaa, et Timéo
