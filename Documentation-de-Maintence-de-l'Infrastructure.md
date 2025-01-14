@@ -44,4 +44,6 @@ Informez tous les utilisateurs que la maintenance est terminée et que les servi
 ## Suivi post-maintenance
 Surveillez les performances des serveurs et les logs pendant quelques jours après la mise à jour pour détecter toute anomalie ou problème résiduel. Il peut être utile de programmer une période de surveillance active pour s'assurer que tout reste stable.
 
+Réalisé par Undarmaa
+
 
