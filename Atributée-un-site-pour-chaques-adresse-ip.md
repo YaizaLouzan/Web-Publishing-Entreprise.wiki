@@ -141,6 +141,3 @@ Nous utiliserons la configuration fournie pour les fichiers `.conf`. Chaque site
   ```
 
 ---
-
-### **Conclusion**
-Avec cette configuration, vous aurez trois sites WordPress distincts, hébergés sur des IP différentes avec une version de configuration Apache adaptée à votre environnement. 🎉
